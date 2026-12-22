@@ -7,10 +7,10 @@ I’m a product designer and design engineer based in Lisbon. I work on software
 | Product | What I built | Access |
 | --- | --- | --- |
 | [SOJI Pro](https://hiring.sojistudio.com/pro) | Job search, CV matching and application tracking | Create an account to try it |
-| [Triimz](https://manage.triimz.com/) | A barbershop workspace for appointments, staff and clients | [Explore Demo](https://manage.triimz.com/?demo=agenda) |
-| [Torqo](https://car-stand-phi.vercel.app/login) | A dealership CRM for inventory and purchase decisions | [Explore Demo](https://car-stand-phi.vercel.app/login/demo) |
+| [Triimz](https://manage.triimz.com/) | A barbershop workspace for appointments, staff and clients | [Create an account or sign in](https://manage.triimz.com/) |
+| [Torqo](https://car-stand-phi.vercel.app/login) | A dealership CRM for inventory and purchase decisions | [Staff sign-in](https://car-stand-phi.vercel.app/login) |
 
-Both demos use fictional data and require no account. In **Triimz**, filter the calendar by barber and open a booking. In **Torqo**, compare three offers against six listings and see how the projected margin changes.
+To use the full Torqo workspace, [request a staff account on LinkedIn](https://www.linkedin.com/in/pedro-miguel-serra-65b5a4218/).
 
 ## Selected case studies
 
