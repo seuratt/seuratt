@@ -8,9 +8,9 @@ I’m a product designer and design engineer based in Lisbon. I work on software
 | --- | --- | --- |
 | [SOJI Pro](https://hiring.sojistudio.com/pro) | Job search, CV matching and application tracking | Create an account to try it |
 | [Triimz](https://manage.triimz.com/) | A barbershop workspace for appointments, staff and clients | [Create an account or sign in](https://manage.triimz.com/) |
-| [Torqo](https://car-stand-phi.vercel.app/login) | A dealership CRM for inventory and purchase decisions | [Staff sign-in](https://car-stand-phi.vercel.app/login) |
+| [Torqo](https://car-stand-phi.vercel.app/login) | A dealership CRM for inventory and purchase decisions | [Request access](https://car-stand-phi.vercel.app/login/register) |
 
-To use the full Torqo workspace, [request a staff account on LinkedIn](https://www.linkedin.com/in/pedro-miguel-serra-65b5a4218/).
+Torqo is a shared dealership workspace. Confirm your email after registering. An administrator reviews each request before granting access.
 
 ## Selected case studies
 
