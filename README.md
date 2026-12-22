@@ -2,15 +2,15 @@
 
 I’m a product designer and design engineer based in Lisbon. I work on software that helps people make decisions, from publishing public information to evaluating the price of a used car. I prototype in Figma and build with React, Next.js and Supabase.
 
-## Try the products
+## Live products
 
-| Interactive demo | What you can do |
-| --- | --- |
-| [Torqo](https://seuratt.github.io/decision-lab/#torqo) | Inspect comparable listings and decide how much to offer for a car. |
-| [SOJI](https://seuratt.github.io/decision-lab/#soji) | Compare a CV with a job, edit a message and track the application. |
-| [Triimz](https://seuratt.github.io/decision-lab/#triimz) | Book as a customer and see the appointment on the team calendar. |
+| Product | What I built | Access |
+| --- | --- | --- |
+| [SOJI Pro](https://hiring.sojistudio.com/pro) | Job search, CV matching and application tracking | Create an account to try it |
+| [Triimz](https://manage.triimz.com/) | A barbershop workspace for appointments, staff and clients | Sign in |
+| [Torqo](https://car-stand-phi.vercel.app/login) | A dealership CRM for inventory and purchase decisions | Sign in |
 
-[Browse the demo code](https://github.com/seuratt/decision-lab) · Built independently in React and TypeScript with fictional data. Production code is available for private review on request.
+For access to Triimz or Torqo, [message me on LinkedIn](https://www.linkedin.com/in/pedro-miguel-serra-65b5a4218/). You can explore the interfaces below without signing in.
 
 ## Selected case studies
 
